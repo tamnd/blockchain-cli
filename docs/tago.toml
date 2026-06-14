@@ -1,0 +1,10 @@
+title       = "blockchain"
+baseURL     = "https://blockchain-cli.tamnd.com/"
+description = "A command line for blockchain."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/blockchain-cli"
